@@ -1,0 +1,13 @@
+# Archivo de requerimientos y librerias a usar 
+
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+requests
+chromadb
+sentence-transformers
+tqdm
+pymupdf # la usamos para pymupdf para extrar la info del archivo 
+python-dotenv  # para cargar el archivo .env con las variables de entorno
+
